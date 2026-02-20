@@ -1,0 +1,11 @@
+CRITICAL - 2026-02-18 11:56:26 --> ErrorException: Undefined property: stdClass::$lineAmount
+[Method: GET, Route: bills/view-bill/25]
+in APPPATH\Controllers\Bills.php on line 794.
+ 1 APPPATH\Controllers\Bills.php(794): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$lineAmount', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Controllers\\Bills.php', 794)
+ 2 APPPATH\Controllers\Bills.php(747): App\Controllers\Bills->getBilledItems('25')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Bills->viewBill('25', '25')
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bills))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

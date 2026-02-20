@@ -1,0 +1,34 @@
+ERROR - 2026-02-03 05:26:34 --> mysqli_sql_exception: Table 'pos.pos_menus' doesn't exist in C:\xampp\htdocs\icecream_pos\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\icecream_pos\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `po...', 0)
+#1 C:\xampp\htdocs\icecream_pos\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `po...')
+#2 C:\xampp\htdocs\icecream_pos\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `po...')
+#3 C:\xampp\htdocs\icecream_pos\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `po...', Array, false)
+#4 C:\xampp\htdocs\icecream_pos\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\icecream_pos\system\BaseModel.php(840): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\icecream_pos\system\Model.php(802): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp\htdocs\icecream_pos\app\Controllers\SyncController.php(254): CodeIgniter\Model->insert(Array)
+#8 C:\xampp\htdocs\icecream_pos\system\CodeIgniter.php(933): App\Controllers\SyncController->syncMenu()
+#9 C:\xampp\htdocs\icecream_pos\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SyncController))
+#10 C:\xampp\htdocs\icecream_pos\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\icecream_pos\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\icecream_pos\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\icecream_pos\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+ERROR - 2026-02-03 05:59:59 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`icecream_pos`.`pos_products`, CONSTRAINT `fk_pos_products_map` FOREIGN KEY (`map_id`) REFERENCES `pos_product_mapping` (`id`) ON DELETE CASCADE) in C:\xampp\htdocs\icecream_pos\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\icecream_pos\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `pos_pro...', 0)
+#1 C:\xampp\htdocs\icecream_pos\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `pos_pro...')
+#2 C:\xampp\htdocs\icecream_pos\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `pos_pro...')
+#3 C:\xampp\htdocs\icecream_pos\system\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `pos_pro...', Array, false)
+#4 C:\xampp\htdocs\icecream_pos\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\xampp\htdocs\icecream_pos\system\BaseModel.php(1028): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\xampp\htdocs\icecream_pos\system\Model.php(865): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\xampp\htdocs\icecream_pos\app\Controllers\SyncController.php(187): CodeIgniter\Model->update('1', Array)
+#8 C:\xampp\htdocs\icecream_pos\system\CodeIgniter.php(933): App\Controllers\SyncController->syncMappedProduct()
+#9 C:\xampp\htdocs\icecream_pos\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SyncController))
+#10 C:\xampp\htdocs\icecream_pos\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\icecream_pos\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\icecream_pos\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\icecream_pos\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}

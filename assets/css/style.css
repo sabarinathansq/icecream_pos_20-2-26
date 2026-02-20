@@ -1,0 +1,27 @@
+body[data-sidebar="dark"].vertical-collpsed {
+  min-height: 100dvh;
+}
+.fv-form-bootstrap .help-block {
+  color: red;
+  display: block;
+}
+.min-vh-70 {
+  min-height: 70dvh;
+}
+.min-vh-80 {
+  min-height: 80dvh;
+}
+
+.btn {
+  padding: 0.35rem 0.75rem !important;
+}
+
+table.table.table-bordered > thead > tr {
+  background-color: #e9ecef !important;
+}
+
+.checkbox .toggle-switch-cbx,
+.toggle-switch-cbx {
+  height: 25px !important;
+  width: 50px !important;
+}

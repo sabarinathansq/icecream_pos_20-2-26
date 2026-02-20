@@ -1,0 +1,147 @@
+CRITICAL - 2026-02-20 04:54:52 --> ErrorException: Undefined property: stdClass::$start_datetime
+[Method: GET, Route: reports/day-end-report/1]
+in APPPATH\Controllers\Report.php on line 453.
+ 1 APPPATH\Controllers\Report.php(453): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$start_datetime', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Controllers\\Report.php', 453)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Report->dayEndReportView('1', '1')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Report))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-20 05:05:52 --> ErrorException: Undefined property: CodeIgniter\View\View::$productModel
+[Method: GET, Route: reports/day-end-report/1]
+in APPPATH\Views\reports\pages\dayend_view.php on line 214.
+ 1 APPPATH\Views\reports\pages\dayend_view.php(214): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$productModel', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Views\\reports\\pages\\dayend_view.php', 214)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\icecream_pos\\app\\Views\\reports\\pages\\dayend_view.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('reports/pages/dayend_view', [], true)
+ 5 APPPATH\Controllers\Report.php(538): view('reports/pages/dayend_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Report->dayEndReportView('1', '1')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Report))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-20 05:30:11 --> ErrorException: Undefined variable $totalPaymenetAmount
+[Method: GET, Route: reports/day-end-report-pdf/1]
+in APPPATH\Controllers\Report.php on line 759.
+ 1 APPPATH\Controllers\Report.php(759): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $totalPaymenetAmount', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Controllers\\Report.php', 759)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Report->dayEndReportPDF('1', '1')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Report))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-02-20 07:24:42 --> mysqli_sql_exception: Operand should contain 1 column(s) in C:\xampp\htdocs\icecream_pos\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\icecream_pos\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `permiss...', 0)
+#1 C:\xampp\htdocs\icecream_pos\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `permiss...')
+#2 C:\xampp\htdocs\icecream_pos\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `permiss...')
+#3 C:\xampp\htdocs\icecream_pos\system\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `permiss...', Array, false)
+#4 C:\xampp\htdocs\icecream_pos\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\xampp\htdocs\icecream_pos\system\BaseModel.php(1028): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\xampp\htdocs\icecream_pos\system\Model.php(865): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\xampp\htdocs\icecream_pos\app\Controllers\StaffController.php(244): CodeIgniter\Model->update('2', Array)
+#8 C:\xampp\htdocs\icecream_pos\system\CodeIgniter.php(933): App\Controllers\StaffController->savePermission('1', '1')
+#9 C:\xampp\htdocs\icecream_pos\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StaffController))
+#10 C:\xampp\htdocs\icecream_pos\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\icecream_pos\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\icecream_pos\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\icecream_pos\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+ERROR - 2026-02-20 07:25:57 --> mysqli_sql_exception: Operand should contain 1 column(s) in C:\xampp\htdocs\icecream_pos\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\icecream_pos\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `permiss...', 0)
+#1 C:\xampp\htdocs\icecream_pos\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `permiss...')
+#2 C:\xampp\htdocs\icecream_pos\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `permiss...')
+#3 C:\xampp\htdocs\icecream_pos\system\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `permiss...', Array, false)
+#4 C:\xampp\htdocs\icecream_pos\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\xampp\htdocs\icecream_pos\system\BaseModel.php(1028): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\xampp\htdocs\icecream_pos\system\Model.php(865): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\xampp\htdocs\icecream_pos\app\Controllers\StaffController.php(247): CodeIgniter\Model->update('2', Array)
+#8 C:\xampp\htdocs\icecream_pos\system\CodeIgniter.php(933): App\Controllers\StaffController->savePermission('1', '1')
+#9 C:\xampp\htdocs\icecream_pos\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StaffController))
+#10 C:\xampp\htdocs\icecream_pos\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\icecream_pos\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\icecream_pos\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\icecream_pos\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-02-20 09:56:32 --> ErrorException: Undefined property: CodeIgniter\View\View::$db
+[Method: GET, Route: staffs]
+in APPPATH\Views\template\header.php on line 331.
+ 1 APPPATH\Views\template\header.php(331): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$db', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Views\\template\\header.php', 331)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\icecream_pos\\app\\Views\\template\\header.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('template/header', [], true)
+ 5 APPPATH\Controllers\StaffController.php(53): view('template/header', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StaffController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-20 09:57:53 --> ErrorException: Undefined property: stdClass::$mobile_number
+[Method: GET, Route: profile]
+in APPPATH\Views\profile\staff.php on line 32.
+ 1 APPPATH\Views\profile\staff.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$mobile_number', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Views\\profile\\staff.php', 32)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\icecream_pos\\app\\Views\\profile\\staff.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('profile/staff', [], true)
+ 5 APPPATH\Controllers\Profile.php(77): view('profile/staff', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profile->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profile))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-20 09:59:30 --> Error: Call to a member function where() on null
+[Method: GET, Route: dashboard]
+in APPPATH\Controllers\Home.php on line 69.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-20 10:00:20 --> ErrorException: Undefined property: stdClass::$mobile_number
+[Method: GET, Route: profile]
+in APPPATH\Views\profile\staff.php on line 32.
+ 1 APPPATH\Views\profile\staff.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$mobile_number', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Views\\profile\\staff.php', 32)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\icecream_pos\\app\\Views\\profile\\staff.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('profile/staff', [], true)
+ 5 APPPATH\Controllers\Profile.php(77): view('profile/staff', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profile->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profile))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-20 10:00:22 --> ErrorException: Undefined property: stdClass::$mobile_number
+[Method: GET, Route: profile]
+in APPPATH\Views\profile\staff.php on line 32.
+ 1 APPPATH\Views\profile\staff.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$mobile_number', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Views\\profile\\staff.php', 32)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\icecream_pos\\app\\Views\\profile\\staff.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('profile/staff', [], true)
+ 5 APPPATH\Controllers\Profile.php(77): view('profile/staff', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profile->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profile))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-20 10:01:13 --> ErrorException: Undefined property: stdClass::$email
+[Method: GET, Route: profile]
+in APPPATH\Views\profile\staff.php on line 38.
+ 1 APPPATH\Views\profile\staff.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$email', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Views\\profile\\staff.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\icecream_pos\\app\\Views\\profile\\staff.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('profile/staff', [], true)
+ 5 APPPATH\Controllers\Profile.php(77): view('profile/staff', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profile->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profile))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

@@ -1,0 +1,27 @@
+CRITICAL - 2026-02-13 13:53:47 --> ErrorException: Undefined variable $paymentModes
+[Method: GET, Route: bills/edit-bill/15]
+in APPPATH\Views\bills\pages\edit_full_billing.php on line 1084.
+ 1 APPPATH\Views\bills\pages\edit_full_billing.php(1084): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $paymentModes', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Views\\bills\\pages\\edit_full_billing.php', 1084)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\icecream_pos\\app\\Views\\bills\\pages\\edit_full_billing.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('bills/pages/edit_full_billing', [], true)
+ 5 APPPATH\Controllers\Bills.php(1230): view('bills/pages/edit_full_billing', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Bills->updateBill('15', '15')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bills))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-13 14:02:17 --> ErrorException: Undefined property: stdClass::$amount
+[Method: GET, Route: bills/edit-bill/15]
+in APPPATH\Controllers\Bills.php on line 1269.
+ 1 APPPATH\Controllers\Bills.php(1269): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$amount', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Controllers\\Bills.php', 1269)
+ 2 [internal function]: App\Controllers\Bills->App\Controllers\{closure}(Object(stdClass))
+ 3 APPPATH\Controllers\Bills.php(1264): array_map(Object(Closure), [...])
+ 4 APPPATH\Controllers\Bills.php(1227): App\Controllers\Bills->getPaymentDetailsRaw('15')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Bills->openEditBill('15', '15')
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bills))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

@@ -1,0 +1,76 @@
+CRITICAL - 2026-02-10 08:01:57 --> ParseError: syntax error, unexpected token "."
+[Method: GET, Route: bills]
+in APPPATH\Controllers\Bills.php on line 373.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\icecream_pos\\app\\Controllers\\Bills.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Bills')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Bills')
+ 4 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Bills', true)
+ 5 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-10 12:52:36 --> ErrorException: Undefined property: stdClass::$total
+[Method: GET, Route: bills/print-bill/2]
+in APPPATH\Controllers\Bills.php on line 451.
+ 1 APPPATH\Controllers\Bills.php(451): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$total', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Controllers\\Bills.php', 451)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Bills->printBillPDF('2', '2')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bills))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-10 13:17:37 --> ErrorException: Attempt to read property "name" on array
+[Method: GET, Route: bills/print-bill/2]
+in APPPATH\Controllers\Bills.php on line 505.
+ 1 APPPATH\Controllers\Bills.php(505): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "name" on array', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Controllers\\Bills.php', 505)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Bills->printBillPDF('2', '2')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bills))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-02-10 13:21:51 --> mysqli_sql_exception: Unknown column 'display_name' in 'field list' in C:\xampp\htdocs\icecream_pos\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\icecream_pos\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `stores`...', 0)
+#1 C:\xampp\htdocs\icecream_pos\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `stores`...')
+#2 C:\xampp\htdocs\icecream_pos\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `stores`...')
+#3 C:\xampp\htdocs\icecream_pos\system\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `stores`...', Array, false)
+#4 C:\xampp\htdocs\icecream_pos\app\Controllers\SyncController.php(483): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\icecream_pos\system\CodeIgniter.php(933): App\Controllers\SyncController->syncStore()
+#6 C:\xampp\htdocs\icecream_pos\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SyncController))
+#7 C:\xampp\htdocs\icecream_pos\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\icecream_pos\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\icecream_pos\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\icecream_pos\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-02-10 14:10:00 --> ErrorException: Undefined property: stdClass::$bill_no
+[Method: GET, Route: bills/print-bill/3]
+in APPPATH\Controllers\Bills.php on line 519.
+ 1 APPPATH\Controllers\Bills.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$bill_no', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Controllers\\Bills.php', 519)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Bills->printBillPDF('3', '3')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bills))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-10 14:10:36 --> ErrorException: Undefined property: stdClass::$created_on
+[Method: GET, Route: bills/print-bill/3]
+in APPPATH\Controllers\Bills.php on line 520.
+ 1 APPPATH\Controllers\Bills.php(520): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$created_on', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Controllers\\Bills.php', 520)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Bills->printBillPDF('3', '3')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bills))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-10 14:10:49 --> ErrorException: Undefined variable $totalQty
+[Method: GET, Route: bills/print-bill/3]
+in APPPATH\Controllers\Bills.php on line 623.
+ 1 APPPATH\Controllers\Bills.php(623): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $totalQty', 'C:\\xampp\\htdocs\\icecream_pos\\app\\Controllers\\Bills.php', 623)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Bills->printBillPDF('3', '3')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bills))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

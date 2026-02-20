@@ -1,0 +1,36 @@
+CRITICAL - 2026-02-11 12:16:04 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pos/models/add_tax.php"
+[Method: GET, Route: admin/tax/save-tax/0]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pos/models/add_tax.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('pos/models/add_tax', [], true)
+ 3 APPPATH\Controllers\AdminController.php(362): view('pos/models/add_tax', [])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->taxOperations('0', '0')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-11 12:16:13 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pos/models/add_tax.php"
+[Method: GET, Route: admin/tax/save-tax/0]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pos/models/add_tax.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('pos/models/add_tax', [], true)
+ 3 APPPATH\Controllers\AdminController.php(362): view('pos/models/add_tax', [])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->taxOperations('0', '0')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-11 12:17:04 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/tax/model/add_tax.php"
+[Method: GET, Route: admin/tax/save-tax/0]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/tax/model/add_tax.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/tax/model/add_tax', [], true)
+ 3 APPPATH\Controllers\AdminController.php(362): view('admin/tax/model/add_tax', [])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->taxOperations('0', '0')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
